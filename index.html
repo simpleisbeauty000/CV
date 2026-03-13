@@ -3,137 +3,231 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Patrick Kwan | Business & System Analyst</title>
+    <title>Patrick Kwan | Business &amp; System Analyst</title>
     <style>
         :root {
-            --primary-color: #0f2b46; 
-            --secondary-color: #4a4a4a; 
-            --accent-color: #eef2f5; 
-            --text-color: #333333;
+            --primary-color: #0f2b46;
+            --secondary-color: #5a6773;
+            --accent-color: #eef2f5;
+            --text-color: #2f3438;
             --paper-color: #ffffff;
+            --muted-border: #d9e0e6;
+            --highlight-bg: #f4f7fa;
         }
 
+        * { box-sizing: border-box; }
+
         body {
-            font-family: 'Arial', sans-serif;
-            background-color: var(--accent-color);
-            color: var(--text-color);
-            line-height: 1.6;
             margin: 0;
-            padding: 20px;
+            padding: 24px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--accent-color);
+            color: var(--text-color);
+            line-height: 1.65;
         }
 
         .container {
-            max-width: 850px;
+            max-width: 900px;
             margin: 0 auto;
-            background-color: var(--paper-color);
-            padding: 50px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            background: var(--paper-color);
+            padding: 48px 52px;
+            box-shadow: 0 8px 28px rgba(15, 43, 70, 0.10);
             border-top: 6px solid var(--primary-color);
         }
 
         h1, h2, h3 {
-            font-family: 'Georgia', serif;
+            font-family: Georgia, "Times New Roman", serif;
             color: var(--primary-color);
             margin-top: 0;
         }
 
-        h1 { font-size: 2.4em; margin-bottom: 5px; }
-        h2 { 
-            font-size: 1.3em; 
-            border-bottom: 2px solid #ddd; 
-            padding-bottom: 5px; 
-            margin-top: 30px; 
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: 0.03em;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            margin-top: 34px;
+            margin-bottom: 14px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid var(--muted-border);
             text-transform: uppercase;
+            letter-spacing: 0.06em;
         }
 
-        .contact-info { text-align: center; margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
-        .job-meta { font-style: italic; color: var(--secondary-color); margin-bottom: 10px; }
-        
+        h3 {
+            font-size: 1.18rem;
+            margin-bottom: 4px;
+        }
+
+        p {
+            margin: 0 0 12px 0;
+        }
+
+        ul {
+            margin: 0 0 18px 0;
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .contact-info {
+            text-align: center;
+            padding-bottom: 22px;
+            border-bottom: 1px solid #e8edf2;
+            margin-bottom: 28px;
+        }
+
+        .role-title {
+            font-weight: 700;
+            font-size: 1.02rem;
+            color: var(--secondary-color);
+            margin-bottom: 8px;
+        }
+
+        .contact-line {
+            color: var(--secondary-color);
+            font-size: 0.98rem;
+        }
+
+        .job {
+            margin-bottom: 24px;
+        }
+
+        .job-meta {
+            color: var(--secondary-color);
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
         .highlight-box {
-            background-color: #f0f4f8;
+            background: var(--highlight-bg);
             border-left: 4px solid var(--primary-color);
-            padding: 10px 15px;
-            margin: 10px 0;
-            font-size: 0.95em;
+            padding: 11px 14px;
+            margin: 10px 0 12px 0;
         }
 
-        ul { padding-left: 20px; }
-        li { margin-bottom: 6px; }
+        .skill-list p,
+        .education p {
+            margin-bottom: 8px;
+        }
 
-        @media (max-width: 600px) { .container { padding: 20px; } }
+        strong {
+            color: #1f2d3a;
+        }
+
+        @media (max-width: 700px) {
+            body { padding: 14px; }
+            .container { padding: 28px 22px; }
+            h1 { font-size: 2rem; }
+        }
     </style>
 </head>
 <body>
+    <div class="container">
+        <div class="contact-info">
+            <h1>PATRICK KWAN</h1>
+            <div class="role-title">Business &amp; System Analyst</div>
+            <div class="contact-line">Email: patrickkwankct@gmail.com | Phone: 92740074</div>
+        </div>
 
-<div class="container">
-    <div class="contact-info">
-        <h1>PATRICK KWAN</h1>
-        <p><strong>Business & System Analyst</strong><br>
-        Email: patrickkwankct@gmail.com | Phone: 92740074</p>
+        <h2>Professional Summary</h2>
+        <p>Business &amp; System Analyst with over 20 years of experience driving digital transformation and system enhancements in the Banking, Aviation, and Utilities sectors. Expert in bridging the gap between business stakeholders and technical teams using Agile Scrum methodologies. Proven track record of managing end-to-end project lifecycles—from requirement elicitation to UAT coordination—for high-traffic platforms serving millions of users. Strong technical background in system architecture combined with a Master’s degree in Finance.</p>
+
+        <h2>Core Competencies</h2>
+        <ul>
+            <li><strong>Business Analysis:</strong> Requirement Elicitation, User Stories, Functional Specifications, Process Mapping.</li>
+            <li><strong>Project Delivery:</strong> Agile/Scrum, SDLC Management, UAT/SIT Coordination, Vendor Management.</li>
+            <li><strong>Domain Expertise:</strong> Digital Banking, Wealth Management, Airline Systems, GIS/Utilities.</li>
+            <li><strong>Technical Proficiency:</strong> SQL, System Migration, Data Analysis.</li>
+        </ul>
+
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+            <h3>Digital Policy Office | Contract System Analyst</h3>
+            <div class="job-meta">Aug 2023 – Jul 2025</div>
+            <ul>
+                <li>Coordinated the end-to-end project execution of a one-stop personalized digital services platform serving millions of customers.</li>
+                <li>Managed the User Acceptance Testing (UAT) and System Integration Testing (SIT) phases, ensuring high-quality product delivery.</li>
+                <li>Liaised between business users and external vendors to gather complex requirements and understand needs.</li>
+                <li>Led the delivery of critical Business As Usual (BAU) fixes and system enhancements to maintain application stability.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Robert Walters (Secondment at DBS Bank) | Technical Project Manager</h3>
+            <div class="job-meta">Jun 2022 – Nov 2022</div>
+            <ul>
+                <li>Managed the initiation and execution of wealth account onboarding and credit card system projects.</li>
+                <li>Led a cross-functional team of 5 analysts and developers, coordinating effectively with technical stakeholders.</li>
+                <li>Successfully delivered enhancements for the Loan Application system and liaised with users to gather requirements.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Chinasoft International (Secondment at Hang Seng Bank) | Business Analyst</h3>
+            <div class="job-meta">Jan 2019 – Dec 2021</div>
+            <ul>
+                <li>Spearheaded the Digital Banking Migration project and the launch of a new Investment Hub function for the mobile app.</li>
+                <li>Acted as the bridge between business and technical teams using Agile Scrum methodology.</li>
+                <li>Elicited and negotiated business scope with diverse stakeholders, translating business needs into detailed user stories and technical requirements.</li>
+                <li>Coordinated with Product Owners and Agile Leads to guide engineers, ensuring product development aligned with business value.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Cathay Pacific Airways Ltd (CPA) | Solution Analyst</h3>
+            <div class="job-meta">Feb 2014 – Jan 2019</div>
+
+            <div class="highlight-box"><strong>Impact Highlight:</strong> Redesigned the frontend flight search page to elevate the conversion ratio by 20%.</div>
+            <div class="highlight-box"><strong>Impact Highlight:</strong> Streamlined the content translation workflow by coordinating with European vendors to implement a web-based system, reducing turnaround time from weeks to days.</div>
+
+            <ul>
+                <li>Delivered enhancements to mission-critical systems including Passenger Booking Management and Online Check-in.</li>
+                <li>Participated in UX enhancements for the “Manage Booking” panel and Google App Flight Cards to improve customer engagement.</li>
+                <li>Oversaw the development of solution components, ensuring compliance with corporate standards.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Intergraph HK Limited | Senior Software Engineer</h3>
+            <div class="job-meta">Sep 2011 – Jan 2013</div>
+            <ul>
+                <li>Led project teams in developing and implementing Geographical Information Mapping Systems (GIS) for utility corporates.</li>
+                <li>Managed the full project lifecycle, including requirement collection, system design, development, and release.</li>
+                <li>Delivered pre-sales presentations and technical solution proposals to potential clients.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Hong Kong Electric Co. Ltd | Analyst / Senior IT Developer</h3>
+            <div class="job-meta">Sep 2000 – Sep 2011</div>
+            <ul>
+                <li>Engaged in major SAP ERP (MM/SD/PM) migration projects, documenting functional requirements and system designs.</li>
+                <li>Analyzed and streamlined existing business processes for better resource management.</li>
+                <li>Implemented database designs and system migrations for GIS.</li>
+            </ul>
+        </div>
+
+        <h2>Education</h2>
+        <div class="education">
+            <p><strong>Master of Science in Finance</strong> | The Chinese University of Hong Kong (2009)</p>
+            <p><strong>Bachelor of Engineering</strong> | The University of Hong Kong (2000)</p>
+        </div>
+
+        <h2>Technical Skills</h2>
+        <div class="skill-list">
+            <p><strong>Tools:</strong> Agile/Scrum, JIRA, Confluence, Visio, MS Office.</p>
+            <p><strong>Databases:</strong> Oracle RDBMS, MySQL, MS SQL Server, PL/SQL.</p>
+            <p><strong>Development Knowledge:</strong> HTML5, Java, JavaScript, C#, VB.NET, ASP.NET.</p>
+            <p><strong>Languages:</strong> English (Excellent), Cantonese (Excellent), Mandarin (Good)</p>
+        </div>
     </div>
-
-    <h2>Professional Summary</h2>
-    <p>Business & System Analyst with over 20 years of experience driving digital transformation in Banking, Aviation, and Utilities. Expert in Agile Scrum and bridging the gap between business and technical teams.</p>
-
-    <h2>Core Competencies</h2>
-    <ul>
-        <li><strong>Business Analysis:</strong> Requirement Elicitation, User Stories, Functional Specs, Process Mapping.</li>
-        <li><strong>Project Delivery:</strong> Agile/Scrum, SDLC, UAT/SIT Coordination, Vendor Management.</li>
-        <li><strong>Domain:</strong> Digital Banking, Wealth Management, Airline Systems, GIS/Utilities.</li>
-    </ul>
-
-    <h2>Professional Experience</h2>
-
-    <h3>Digital Policy Office | Contract System Analyst</h3>
-    <div class="job-meta">Aug 2023 – Jul 2025</div>
-    <ul>
-        <li>Coordinated end-to-end execution of a personalized digital services platform for millions of users.</li>
-        <li>Managed UAT and SIT phases to ensure high-quality delivery.</li>
-        <li>Liaised between business users and external vendors for complex requirements.</li>
-    </ul>
-
-    <h3>Robert Walters (DBS Bank) | Technical Project Manager</h3>
-    <div class="job-meta">Jun 2022 – Nov 2022</div>
-    <ul>
-        <li>Managed wealth account onboarding and credit card system projects.</li>
-        <li>Led a cross-functional team of 5 analysts and developers.</li>
-    </ul>
-
-    <h3>Chinasoft International (Hang Seng Bank) | Business Analyst</h3>
-    <div class="job-meta">Jan 2019 – Dec 2021</div>
-    <ul>
-        <li>Spearheaded Digital Banking Migration and the new mobile Investment Hub.</li>
-        <li>Translated business needs into detailed user stories and technical requirements.</li>
-    </ul>
-
-    <h3>Cathay Pacific Airways Ltd | Solution Analyst</h3>
-    <div class="job-meta">Feb 2014 – Jan 2019</div>
-    <div class="highlight-box">
-        <strong>Impact:</strong> Redesigned flight search page, increasing conversion ratio by 20%.
-    </div>
-    <div class="highlight-box">
-        <strong>Efficiency:</strong> Reduced translation turnaround from weeks to days via a new web-based system.
-    </div>
-    <ul>
-        <li>Enhanced Passenger Booking Management and Online Check-in systems.</li>
-    </ul>
-
-    <h3>Hong Kong Electric Co. Ltd | Analyst / Senior IT Developer</h3>
-    <div class="job-meta">Sep 2000 – Sep 2011</div>
-    <ul>
-        <li>Engaged in major SAP ERP migration projects (MM/SD/PM).</li>
-        <li>Implemented database designs and system migrations for GIS.</li>
-    </ul>
-
-    <h2>Education</h2>
-    <p><strong>Master of Science in Finance</strong> | The Chinese University of Hong Kong (2009)<br>
-    <strong>Bachelor of Engineering</strong> | The University of Hong Kong (2000)</p>
-
-    <h2>Technical Skills</h2>
-    <p><strong>Tools:</strong> JIRA, Confluence, Visio, MS Office<br>
-    <strong>Databases:</strong> Oracle, MySQL, MS SQL Server, PL/SQL<br>
-    <strong>Dev:</strong> HTML5, Java, JavaScript, C#, ASP.NET</p>
-</div>
-
 </body>
 </html>
